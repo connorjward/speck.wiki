@@ -1,6 +1,9 @@
 This guide aims to provide a simple breakdown of the small number of steps required to install speck onto your Windows computer.
 Since speck is a very small and simple program I haven't bothered to write a nice graphical program to install it.
 
+This process should also be followed if you want to upgrade speck to the latest version.
+If you do so feel free to delete the files for the older version.
+
 The following steps are for computers running Windows 10 although I imagine a very similar process will work for older versions.
 
 ## 1. Download the code
